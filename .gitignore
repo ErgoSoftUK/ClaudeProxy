@@ -1,0 +1,9 @@
+node_modules
+.nuxt
+.output
+data/config.json
+/.idea/.gitignore
+/.idea/claude-proxy.iml
+/.idea/misc.xml
+/.idea/modules.xml
+/.idea/vcs.xml
